@@ -1,7 +1,6 @@
 import AboutFeaturesSplit from '@/components/sections/about/AboutFeaturesSplit';
 import FeaturesImageBento from '@/components/sections/features/FeaturesImageBento';
 import HeroBillboardBrand from '@/components/sections/hero/HeroBillboardBrand';
-import TestimonialMarqueeCards from '@/components/sections/testimonial/TestimonialMarqueeCards';
 import { Shield, Target, Zap } from "lucide-react";
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
 
@@ -105,48 +104,6 @@ export default function HomePage() {
   </div>
 
 
-  <div id="testimonial" data-section="testimonial">
-    <SectionErrorBoundary name="testimonial">
-          <TestimonialMarqueeCards
-      tag="COMMUNITY"
-      title="THE AWAKENED"
-      description="Feedback from the frontline of street culture."
-      textAnimation="slide-up"
-      testimonials={[
-        {
-          name: "Kenji S.",
-          role: "Designer",
-          quote: "The HAKI line is unparalleled. Real quality.",
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-african-man-standing-outdoors_171337-6951.jpg",
-        },
-        {
-          name: "Sarah M.",
-          role: "Stylist",
-          quote: "KAKUSEI captures the essence of modern streetwear perfectly.",
-          imageSrc: "http://img.b2bpic.net/free-photo/studio-portrait-beautiful-brunette-caucasian-girl-with-long-wavy-hair-wearing-denim-jacket-stylish-grey-hat-she-is-holding-hat-with-manicured-hand-smiling-camera-flirting-with-camera_132075-12409.jpg",
-        },
-        {
-          name: "Alex R.",
-          role: "Content Creator",
-          quote: "Best gear I have ever owned. High quality embroidery.",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-stylish-skateboarder-black-hoodie-cap-sits-ramp-skatepark-summer-time_613910-20869.jpg",
-        },
-        {
-          name: "Hiro T.",
-          role: "Athlete",
-          quote: "Built for the daily grind. Comfortable and sharp.",
-          imageSrc: "http://img.b2bpic.net/free-photo/sideways-image-attractive-trendy-young-caucasian-unshaven-male-wearing-stylish-snapback_343059-3698.jpg",
-        },
-        {
-          name: "Mia L.",
-          role: "Artist",
-          quote: "The philosophy behind the brand resonates with my work.",
-          imageSrc: "http://img.b2bpic.net/free-photo/brunette-girl-bites-her-lip-sight-bun-with-icing-close-up-portrait-stylish-blogger-traveling-france_197531-12007.jpg",
-        },
-      ]}
-    />
-    </SectionErrorBoundary>
-  </div>
     </>
   );
 }
