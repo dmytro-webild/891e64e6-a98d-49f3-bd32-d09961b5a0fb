@@ -1,7 +1,6 @@
 import AboutFeaturesSplit from '@/components/sections/about/AboutFeaturesSplit';
 import FeaturesImageBento from '@/components/sections/features/FeaturesImageBento';
 import HeroBillboardBrand from '@/components/sections/hero/HeroBillboardBrand';
-import SocialProofMarquee from '@/components/sections/social-proof/SocialProofMarquee';
 import TestimonialMarqueeCards from '@/components/sections/testimonial/TestimonialMarqueeCards';
 import { Shield, Target, Zap } from "lucide-react";
 import SectionErrorBoundary from "@/components/ui/SectionErrorBoundary";
@@ -105,24 +104,6 @@ export default function HomePage() {
     </SectionErrorBoundary>
   </div>
 
-  <div id="social-proof" data-section="social-proof">
-    <SectionErrorBoundary name="social-proof">
-          <SocialProofMarquee
-      tag="AFFILIATES"
-      title="JOINED BY LEGENDS"
-      description="Represented by creators, athletes, and anime enthusiasts worldwide."
-      names={[
-        "HAKI LABS",
-        "NINJA GEAR",
-        "TECHWEAR VIBES",
-        "OTAKU MODE",
-        "STREET STYLE DAILY",
-        "MODERN NINJA",
-      ]}
-      textAnimation="fade"
-    />
-    </SectionErrorBoundary>
-  </div>
 
   <div id="testimonial" data-section="testimonial">
     <SectionErrorBoundary name="testimonial">
