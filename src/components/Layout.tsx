@@ -43,7 +43,7 @@ export default function Layout() {
       </main>
       <SectionErrorBoundary name="footer">
         <FooterMinimal
-      brand="KAKUSEI APPAREL © 2024"
+      brand="KAKUSEI APPAREL © 2026"
       copyright="All Rights Reserved."
       socialLinks={[
         {
