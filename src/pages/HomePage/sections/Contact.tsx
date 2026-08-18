@@ -1,14 +1,13 @@
 import React from 'react';
 import SectionErrorBoundary from '@/components/ui/SectionErrorBoundary';
-"import React from 'react';", "import SectionErrorBoundary from '@/components/ui/SectionErrorBoundary';"
 
 export default function ContactSection(): React.JSX.Element {
   return (
     <div id="contact" data-webild-section="contact" data-section="contact">
       <SectionErrorBoundary name="contact">
-        <section className="relative w-full py-20 bg-background text-foreground border-t border-accent/20">
+        <section className="relative w-full bg-background text-foreground border-t border-accent/20">
           <div className="w-content-width mx-auto">
-            <div className="text-center max-w-2xl mx-auto mb-12">
+            <div className="text-center max-w-content-width mx-auto">
               <span className="inline-block text-xs font-mono tracking-widest text-primary-cta uppercase px-3 py-1 bg-primary-cta/10 border border-primary-cta/20 rounded mb-4">
                 CONTACT
               </span>
@@ -20,7 +19,7 @@ export default function ContactSection(): React.JSX.Element {
               </p>
             </div>
 
-            <div className="max-w-xl mx-auto card bg-card border border-accent/20 p-6 md:p-8 rounded-lg">
+            <div className="max-w-content-width mx-auto card bg-card border border-accent/20 p-6 md:p-8 rounded-lg">
               <form onSubmit={(e) => e.preventDefault()} className="space-y-5">
                 <div>
                   <label htmlFor="name" className="block text-xs font-mono uppercase tracking-wider text-accent mb-2">
@@ -53,8 +52,7 @@ export default function ContactSection(): React.JSX.Element {
                   <textarea
                     id="message"
                     rows={4}
-                    placeholder="How can we help?"
-                    className="w-full bg-background border border-accent/30 rounded px-4 py-3 text-foreground placeholder:text-accent/50 focus:outline-none focus:border-primary-cta transition-colors text-sm resize-none"
+                    placeholder="How can we help?"className="w-full bg-background border border-accent/30 rounded px-4 py-3 text-foreground placeholder:text-accent/50 focus:outline-none focus:border-primary-cta transition-colors text-sm resize-none"
                   />
                 </div>
 
