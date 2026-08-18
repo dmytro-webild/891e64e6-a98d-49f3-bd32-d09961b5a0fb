@@ -23,18 +23,6 @@ export default function Layout() {
   {
     "name": "CONTACT",
     "href": "/contact"
-  },
-  {
-    "name": "Hero",
-    "href": "#hero"
-  },
-  {
-    "name": "Philosophy",
-    "href": "#philosophy"
-  },
-  {
-    "name": "Featured",
-    "href": "#featured"
   }
 ];
 
