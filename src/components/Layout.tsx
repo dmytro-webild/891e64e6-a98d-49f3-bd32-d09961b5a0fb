@@ -22,7 +22,7 @@ export default function Layout() {
   },
   {
     "name": "CONTACT",
-    "href": "/contact"
+    "href": "#contact"
   }
 ];
 

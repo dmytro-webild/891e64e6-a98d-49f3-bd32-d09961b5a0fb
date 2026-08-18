@@ -10,7 +10,8 @@ import PhilosophySection from './HomePage/sections/Philosophy';
 import FeaturedSection from './HomePage/sections/Featured';
 
 
-import ReviewsSection from './HomePage/sections/Reviews';export default function HomePage(): React.JSX.Element {
+import ReviewsSection from './HomePage/sections/Reviews';
+import ContactSection from './HomePage/sections/Contact';export default function HomePage(): React.JSX.Element {
   return (
 <>
   <HeroSection />
@@ -19,6 +20,7 @@ import ReviewsSection from './HomePage/sections/Reviews';export default function
 
   <FeaturedSection />
       <ReviewsSection />
+      <ContactSection />
 
 
     </>
